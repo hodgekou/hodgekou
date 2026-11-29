@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm hodgekou 👋</h1>
 
 <p align="center">
-  I build small, focused, open-source tools for macOS and personal knowledge workflows.<br>
-  做一些小而专注的开源工具：macOS 效率工具 · 个人知识管理
+  I build small, focused, open-source tools for macOS, Windows and personal knowledge workflows.<br>
+  做一些小而专注的开源工具：macOS / Windows 效率工具 · 个人知识管理
 </p>
 
 ---
@@ -18,17 +18,23 @@
 
 ### [Keyfari](https://github.com/hodgekou/keyfari) — the keyboard instead of the mouse
 
-Keyboard-driven navigation for macOS. Press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>Space</kbd>, letter labels appear on every button, link and menu item across all displays — type a label to click it. A free, open-source alternative to Vimac and Homerow, with find-by-name, keyboard scrolling, Mission Control window picking, and on-device OCR for text inside images.
+Keyboard-driven navigation for macOS and Windows. Press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>Space</kbd> on a Mac or <kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd> on Windows, letter labels appear on every button, link and menu item across all displays — type a label to click it. A free, open-source alternative to Vimac and Homerow, with find-by-name, keyboard scrolling, on-device OCR for text inside images, and Mission Control window picking on macOS.
 
-键盘代替鼠标：输入标签即可点击 Mac 上任意按钮、链接和菜单。
+键盘代替鼠标：输入标签即可点击 Mac 和 Windows 上任意按钮、链接和菜单。
+
+**macOS**
 
 ```sh
 brew install --cask hodgekou/keyfari/keyfari
 ```
 
-<a href="https://github.com/hodgekou/keyfari/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/hodgekou/keyfari"></a>
+**Windows** (preview) — download `Keyfari-win-x64-Setup.exe` (or `-arm64-` for Arm PCs) from the newest **Keyfari for Windows** release on the [releases page](https://github.com/hodgekou/keyfari/releases).
+
+<a href="https://github.com/hodgekou/keyfari/releases/latest"><img alt="macOS release" src="https://img.shields.io/github/v/release/hodgekou/keyfari?filter=v*&label=macOS&logo=apple&logoColor=white"></a>
+<a href="https://github.com/hodgekou/keyfari/releases"><img alt="Windows release" src="https://img.shields.io/github/v/release/hodgekou/keyfari?include_prereleases&filter=windows-v*&label=Windows"></a>
 <a href="https://github.com/hodgekou/keyfari/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/hodgekou/keyfari?style=flat"></a>
 <img alt="Swift" src="https://img.shields.io/badge/Swift-macOS%2014%2B-F05138?logo=swift&logoColor=white">
+<img alt="C#" src="https://img.shields.io/badge/C%23-Windows%2010%2B-512BD4?logo=dotnet&logoColor=white">
 <img alt="License" src="https://img.shields.io/github/license/hodgekou/keyfari">
 · [Website](https://hodgekou.github.io/keyfari/)
 
