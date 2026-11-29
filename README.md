@@ -35,7 +35,7 @@ brew install --cask hodgekou/keyfari/keyfari
 <a href="https://github.com/hodgekou/keyfari/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/hodgekou/keyfari?style=flat"></a>
 <img alt="Swift" src="https://img.shields.io/badge/Swift-macOS%2014%2B-F05138?logo=swift&logoColor=white">
 <img alt="C#" src="https://img.shields.io/badge/C%23-Windows%2010%2B-512BD4?logo=dotnet&logoColor=white">
-<img alt="License" src="https://img.shields.io/github/license/hodgekou/keyfari">
+<img alt="License" src="https://img.shields.io/github/license/hodgekou/keyfari?cacheSeconds=86400">
 · [Website](https://hodgekou.github.io/keyfari/)
 
 </td>
@@ -59,7 +59,7 @@ curl -fsSL https://raw.githubusercontent.com/hodgekou/doorman/main/install.sh | 
 <a href="https://github.com/hodgekou/doorman/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/hodgekou/doorman"></a>
 <a href="https://github.com/hodgekou/doorman/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/hodgekou/doorman?style=flat"></a>
 <img alt="Swift" src="https://img.shields.io/badge/Swift-macOS%2013%2B-F05138?logo=swift&logoColor=white">
-<img alt="License" src="https://img.shields.io/github/license/hodgekou/doorman">
+<img alt="License" src="https://img.shields.io/github/license/hodgekou/doorman?cacheSeconds=86400">
 · [Website](https://hodgekou.github.io/doorman/)
 
 </td>
@@ -79,7 +79,7 @@ Sync your WeRead (微信读书) shelf, progress, highlights, notes and reading s
 <a href="https://github.com/hodgekou/weread2notion-AI/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/hodgekou/weread2notion-AI"></a>
 <a href="https://github.com/hodgekou/weread2notion-AI/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/hodgekou/weread2notion-AI?style=flat"></a>
 <img alt="Python" src="https://img.shields.io/badge/Python-GitHub%20Actions-3776AB?logo=python&logoColor=white">
-<img alt="License" src="https://img.shields.io/github/license/hodgekou/weread2notion-AI">
+<img alt="License" src="https://img.shields.io/github/license/hodgekou/weread2notion-AI?cacheSeconds=86400">
 · [使用指南](https://hodgekou.github.io/weread2notion-AI/guide.html) · [Notion 模板](https://app.notion.com/p/wph/Template-3a329affe5af800b8581f98b71e948fb)
 
 </td>
