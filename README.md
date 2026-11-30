@@ -66,6 +66,37 @@ curl -fsSL https://raw.githubusercontent.com/hodgekou/doorman/main/install.sh | 
 </tr>
 <tr>
 <td width="120" align="center" valign="top">
+  <a href="https://github.com/hodgekou/gitdiff"><img src="https://raw.githubusercontent.com/hodgekou/gitdiff/main/src-tauri/icons/128x128%402x.png" width="96" alt="GitDiff"></a>
+</td>
+<td valign="top">
+
+### [GitDiff](https://github.com/hodgekou/gitdiff) — a git client with a commit graph you can actually follow
+
+A lightweight desktop git client for macOS and Windows. History is drawn as a clean commit graph made only of horizontal and vertical lines, diffs open side by side or unified, and you can stage a whole file, a hunk or just the lines you select. Branches, remotes, tags and stashes sit in the sidebar, and every repository gets its own terminal.
+
+轻量的桌面 Git 客户端：提交图只有横线和竖线，一眼就能看懂；可以按文件、按块或按选中的行暂存。
+
+**macOS**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/hodgekou/gitdiff/main/scripts/install.sh | bash
+```
+
+**Windows** (x64), in PowerShell:
+
+```powershell
+irm https://raw.githubusercontent.com/hodgekou/gitdiff/main/scripts/install.ps1 | iex
+```
+
+<a href="https://github.com/hodgekou/gitdiff/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/hodgekou/gitdiff"></a>
+<a href="https://github.com/hodgekou/gitdiff/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/hodgekou/gitdiff?style=flat"></a>
+<img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows-lightgrey">
+<img alt="License" src="https://img.shields.io/github/license/hodgekou/gitdiff?cacheSeconds=86400">
+
+</td>
+</tr>
+<tr>
+<td width="120" align="center" valign="top">
   <a href="https://github.com/hodgekou/weread2notion-AI"><img src="https://raw.githubusercontent.com/hodgekou/weread2notion-AI/main/asset/weread2notion-social-preview.png" width="110" alt="WeRead2Notion AI"></a>
 </td>
 <td valign="top">
